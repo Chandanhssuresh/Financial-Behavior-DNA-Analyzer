@@ -184,7 +184,8 @@ UPLOADTHING_APP_ID=""
 
 🛠️ Installation & Setup
 1️⃣ Clone the repo
-git clone https://github.com/your-username/financial-dna-analyzer.git
+git clone https://github.com/Chandanhssuresh/Financial-Behavior-DNA-Analyzer.git
+
 cd financial-dna-analyzer
 
 2️⃣ Install dependencies
